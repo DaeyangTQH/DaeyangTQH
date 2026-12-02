@@ -8,7 +8,6 @@
 - I am currently a 3rd-year student at FPT University  
 - Currently learning and exploring **Spring Framework, Microservices, Python, Machine Learning,...**  
 - Interested in **new technologies, backend development, system design,...**  
-- Quote: *"Fight until death."*  
 - Contact me: **tranquochaibavi@gmail.com**
 
 
